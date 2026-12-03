@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+*.log
+*.tsbuildinfo
+__pycache__
+
+# Client estimates stay off the public repo
+*.pdf
